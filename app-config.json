@@ -188,6 +188,19 @@
       "step": 2
     },
     {
+      "id": "auto-mode",
+      "video": "auto-mode-8f282dea.mp4",
+      "image": "auto-mode-8f282dea.webp",
+      "title": {
+        "en": "How does Auto Mode write the script by itself?",
+        "my": "Auto Mode နဲ့ ဇာတ်ညွှန်း သူ့ဘာသာ ရေးနည်း"
+      },
+      "seconds": 70,
+      "bytes": 4271066,
+      "place": "script",
+      "icon": "sparkle"
+    },
+    {
       "id": "script-parts",
       "video": "script-parts-8abc3ab3.mp4",
       "image": "script-parts-8abc3ab3.webp",
