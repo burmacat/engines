@@ -6,22 +6,12 @@
   "report_schema": 2,
   "carousel_items": [
     {
-      "id": "coming-soon",
-      "image": "coming-soon.webp",
-      "url": null,
-      "action": "desktop_promo",
+      "id": "desktop-launch",
+      "image": "https://raw.githubusercontent.com/burmacat/engines/main/carousel/desktop-free.webp",
+      "url": "https://t.me/burmacatdesktop/2",
       "label": {
-        "en": "Burma Cat AI for Windows and Mac is coming soon",
-        "my": "Windows နှင့် Mac အတွက် Burma Cat AI မကြာမီ ရရှိမည်"
-      }
-    },
-    {
-      "id": "telegram",
-      "image": "telegram.webp",
-      "url": "https://t.me/burmacatai",
-      "label": {
-        "en": "Join Burma Cat AI on Telegram",
-        "my": "Burma Cat AI ၏ Telegram သို့ ဝင်ရန်"
+        "en": "Burma Cat Desktop is officially available for free. View on Telegram",
+        "my": "Burma Cat Desktop ကို အခမဲ့ အသုံးပြုနိုင်ပါပြီ။ Telegram တွင် ကြည့်ရန်"
       }
     },
     {
