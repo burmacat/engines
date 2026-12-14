@@ -1,7 +1,7 @@
 {
   "app_versions": {
     "min_android_version": "1.3.1",
-    "min_ios_version": "1.2.0"
+    "min_ios_version": "1.2.1"
   },
   "report_schema": 2,
   "carousel_items": [
