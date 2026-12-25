@@ -13,15 +13,6 @@
         "en": "Leon's City on Facebook: like, share and watch",
         "my": "Leon's မြို့လေး ကို Facebook တွင် Like & Share လုပ်ပြီး ကြည့်ရန်"
       }
-    },
-    {
-      "id": "telegram",
-      "image": "telegram.webp",
-      "url": "https://t.me/burmacatai",
-      "label": {
-        "en": "Join Burma Cat AI on Telegram",
-        "my": "Burma Cat AI ၏ Telegram သို့ ဝင်ရန်"
-      }
     }
   ],
   "help_items": [
