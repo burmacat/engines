@@ -6,12 +6,12 @@
   "report_schema": 2,
   "carousel_items": [
     {
-      "id": "desktop-launch",
-      "image": "https://raw.githubusercontent.com/burmacat/engines/main/carousel/desktop-free.webp",
-      "url": "https://t.me/burmacatdesktop/2",
+      "id": "leon-city",
+      "image": "https://raw.githubusercontent.com/burmacat/engines/main/carousel/leon-city.webp",
+      "url": "https://www.facebook.com/LeonCityMM",
       "label": {
-        "en": "Burma Cat Desktop is officially available for free. View on Telegram",
-        "my": "Burma Cat Desktop ကို အခမဲ့ အသုံးပြုနိုင်ပါပြီ။ Telegram တွင် ကြည့်ရန်"
+        "en": "Leon's City on Facebook: like, share and watch",
+        "my": "Leon's မြို့လေး ကို Facebook တွင် Like & Share လုပ်ပြီး ကြည့်ရန်"
       }
     },
     {
