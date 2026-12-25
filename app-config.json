@@ -52,6 +52,7 @@
       "bytes": 2187202,
       "place": "videos",
       "icon": "folder",
+      "android_only": true,
       "ios_step": 1
     },
     {
@@ -65,7 +66,8 @@
       "seconds": 30,
       "bytes": 1870563,
       "place": "videos",
-      "icon": "info"
+      "icon": "info",
+      "android_only": true
     },
     {
       "id": "stop-remove",
@@ -92,7 +94,8 @@
       "seconds": 73,
       "bytes": 5197253,
       "place": "videos",
-      "icon": "translate"
+      "icon": "translate",
+      "android_only": true
     },
     {
       "id": "make-captions",
@@ -105,7 +108,8 @@
       "seconds": 49,
       "bytes": 3008061,
       "place": "script",
-      "icon": "captions"
+      "icon": "captions",
+      "android_only": true
     },
     {
       "id": "change-subs",
@@ -118,7 +122,8 @@
       "seconds": 31,
       "bytes": 2061072,
       "place": "script",
-      "icon": "upload"
+      "icon": "upload",
+      "android_only": true
     },
     {
       "id": "who-speaks",
@@ -131,7 +136,8 @@
       "seconds": 33,
       "bytes": 1912976,
       "place": "script",
-      "icon": "narrator"
+      "icon": "narrator",
+      "android_only": true
     },
     {
       "id": "narrate-dub",
@@ -144,7 +150,8 @@
       "seconds": 33,
       "bytes": 2095314,
       "place": "script",
-      "icon": "translate"
+      "icon": "translate",
+      "android_only": true
     },
     {
       "id": "script-chatgpt",
@@ -158,7 +165,8 @@
       "bytes": 4353831,
       "place": "script",
       "icon": "paste",
-      "step": 2
+      "step": 2,
+      "android_only": true
     },
     {
       "id": "auto-mode",
@@ -171,7 +179,8 @@
       "seconds": 70,
       "bytes": 4271066,
       "place": "script",
-      "icon": "sparkle"
+      "icon": "sparkle",
+      "android_only": true
     },
     {
       "id": "script-parts",
@@ -184,7 +193,8 @@
       "seconds": 35,
       "bytes": 1912168,
       "place": "script",
-      "icon": "copy"
+      "icon": "copy",
+      "android_only": true
     },
     {
       "id": "script-missing",
@@ -197,7 +207,8 @@
       "seconds": 33,
       "bytes": 2108604,
       "place": "script",
-      "icon": "warning"
+      "icon": "warning",
+      "android_only": true
     },
     {
       "id": "make-all",
@@ -211,7 +222,8 @@
       "bytes": 2372263,
       "place": "voices",
       "icon": "waveform",
-      "step": 3
+      "step": 3,
+      "ios_step": 0
     },
     {
       "id": "voice-speed",
@@ -291,7 +303,8 @@
       "bytes": 1945345,
       "place": "editor",
       "icon": "sliders",
-      "step": 4
+      "step": 4,
+      "android_only": true
     },
     {
       "id": "blur-subs",
@@ -422,7 +435,8 @@
       "bytes": 2586677,
       "place": "exports",
       "icon": "export",
-      "step": 5
+      "step": 5,
+      "ios_step": 0
     },
     {
       "id": "find-video",
@@ -435,7 +449,8 @@
       "seconds": 32,
       "bytes": 1804073,
       "place": "exports",
-      "icon": "film"
+      "icon": "film",
+      "android_only": true
     },
     {
       "id": "resume-export",
@@ -448,7 +463,8 @@
       "seconds": 33,
       "bytes": 2259657,
       "place": "exports",
-      "icon": "forward"
+      "icon": "forward",
+      "android_only": true
     },
     {
       "id": "fair-use",
@@ -487,7 +503,8 @@
       "seconds": 36,
       "bytes": 2035747,
       "place": "exports",
-      "icon": "trash"
+      "icon": "trash",
+      "android_only": true
     },
     {
       "id": "text-speech",
@@ -500,7 +517,8 @@
       "seconds": 31,
       "bytes": 1568637,
       "place": "voice",
-      "icon": "text"
+      "icon": "text",
+      "android_only": true
     },
     {
       "id": "save-voice",
@@ -539,7 +557,8 @@
       "seconds": 43,
       "bytes": 2517596,
       "place": "engine",
-      "icon": "cpu"
+      "icon": "cpu",
+      "android_only": true
     },
     {
       "id": "download-failed",
@@ -552,7 +571,8 @@
       "seconds": 31,
       "bytes": 1719393,
       "place": "engine",
-      "icon": "refresh"
+      "icon": "refresh",
+      "android_only": true
     },
     {
       "id": "update",
@@ -590,7 +610,8 @@
       "seconds": 92,
       "bytes": 6894957,
       "place": "videos",
-      "icon": "translate"
+      "icon": "translate",
+      "android_only": true
     },
     {
       "id": "remove-unnecessary",
